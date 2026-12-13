@@ -22,8 +22,8 @@ export default defineConfig({
   adapter: netlify(),
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Roboto",
+      provider: fontProviders.google(),
       cssVariable: "--font-roboto",
       weights: [400, 700],
       styles: ["normal"],
